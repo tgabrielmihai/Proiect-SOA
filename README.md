@@ -3,8 +3,8 @@
 This repository contains the implementation of the **Pintos** project, developed within the **Operating Systems and Architectures (SOA)** course. The project implements a functional educational operating system, focusing on virtual memory management, process handling, and a persistent file system.
 
 ## Team Members
-* **FARCASANU LARISA-MARIA**
-* **MURESAN ADRIAN-GABRIEL**
+* **FARCĂȘANU LARISA-MARIA**
+* **MUREȘAN ADRIAN-GABRIEL**
 * **TIRLA GABRIEL-MIHAI**
 
 ## Implemented Features
@@ -47,8 +47,8 @@ The project was developed and tested on Linux-based environments (virtual machin
 Acest repository conține implementarea proiectului **Pintos**, realizată în cadrul cursului de **Sisteme de Operare și Arhitecturi (SOA)**. Proiectul implementează un sistem de operare educațional funcțional, cu accent pe gestionarea memoriei virtuale, a proceselor și a unui sistem de fișiere persistent.
 
 ## Membrii Echipei
-* **FARCASANU LARISA-MARIA**
-* **MURESAN ADRIAN-GABRIEL**
+* **FARCĂȘANU LARISA-MARIA**
+* **MUREȘAN ADRIAN-GABRIEL**
 * **TIRLA GABRIEL-MIHAI**
 
 ## Funcționalități Implementate
